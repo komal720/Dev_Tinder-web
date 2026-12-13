@@ -78,5 +78,3 @@ This project helped me understand React component architecture, state management
 
 Built with ❤️ using React.js and Vite.
 
-GitHub Repository:
-https://github.com/komal720/Dev_Tinder-web
